@@ -1,310 +1,97 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <title>Machine Learning Algorithms from Scratch</title>
   <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta http-equiv="X-UA-Compatible" content="ie=edge" />
-
-
-<link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
-<link rel="stylesheet" href="/assets/css/style.css" />
-<link rel="stylesheet" href="/assets/css/navbar.css" />
-
-
-<link href="https://fonts.googleapis.com/css2?family=Muli:wght@300;400;500;600" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css" />
-
-
-<link rel="icon" type="image/png" href="/assets/images/favicon.png" />
-
-
-<link rel="stylesheet" href="/assets/css/custom.css" />
-  
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.1/styles/atom-one-dark.min.css"
-/>
-<link rel="stylesheet" href="/assets/css/single.css" />
-
-
-  
-  
-  
-<script type="application/javascript">
-var doNotTrack = false;
-if (!doNotTrack) {
-	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-	ga('create', 'UA-xxxxxxxx', 'auto');
-	
-	ga('send', 'pageview');
-}
-</script>
-<script async src='https://www.google-analytics.com/analytics.js'></script>
-
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machine Learning Algorithms from Scratch — Mohit Aggarwal</title>
+  <meta name="description" content="Machine Learning Algorithms from Scratch — Technical case study by Mohit Aggarwal." />
+  <link rel="canonical" href="https://mohitagr18.github.io/posts/machinelearning/" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
-
 <body>
-  <div class="container-fluid bg-dimmed wrapper">
-    
-    
-    <nav class="navbar navbar-expand-lg top-navbar final-navbar shadow">
-    <div class="container">
-      <a class="navbar-brand" href="/posts">
-        <img src="/assets/images/logo.png"> </a>
-      <button class="navbar-toggler navbar-light" type="button" >
-        <span class="navbar-toggler-icon"></span>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">MA</span>
+        <span>Mohit Aggarwal</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
       </button>
-
-      <div class="collapse navbar-collapse" id="top-nav-items">
-        <ul class="navbar-nav ml-auto">
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#publications">Publications</a></li>
+          <li><a href="/#experience">Experience</a></li>
+          <li><a href="/#work">Writing &amp; Work</a></li>
+          <li><a href="/#talks">Talks</a></li>
+          <li><a href="/#credentials">Credentials</a></li>
+          <li><a class="nav-cta" href="/files/Mohit_Aggarwal_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
         </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a><span>/</span><a href="/posts/">Archive</a><span>/</span><span>Technical Study</span>
+        </nav>
+        <div class="pub-meta-row">
+          <span class="badge badge-neutral">Technical Study</span>
+          <span class="pub-venue">August 12, 2021</span>
+        </div>
+        <h1 class="paper-title">Machine Learning Algorithms from Scratch</h1>
+        <p class="pub-authors" style="margin-bottom: 0;"><strong>Mohit Aggarwal</strong></p>
       </div>
-    </div>
-</nav>
+    </section>
 
-
-
-    
-    
-<div class="container p-0 read-area">
-  
-  <div class="hero-area col-sm-12" style='background-image: url(https://mohitagr18.github.io/images/posts/ML_Image.jpg);'>
-  </div>
-
-  
-  <div class="page-content">
-    <div class="author-profile ml-auto align-self-lg-center">
-      <img class="rounded-circle" src='/assets/images/profile.png'/>
-      <h5 class="author-name">Mohit Aggarwal</h5>
-      <p>August 12, 2021</p>
-    </div>
-
-    <div class="title">
-      <h1>Machine Learning Algorithms from Scratch</h1>
-    </div>
-
-    <div class="post-content" id="post-content">
-      <p>This is an ongoing project with the idea to showcase various supervised and unsupervised machine learning algorithms coded from scratch using basic Python libraries such as Numpy, Pandas and Matplotlib.</p>
-<p><a href="../links/SLR_Gradient_Descent.html">Part-1: Simple Linear Regression using various Gradient Descent Approaches</a> <br>
+    <section class="article-body">
+      <div class="container post-legacy-body">
+<p>This is an ongoing project with the idea to showcase various supervised and unsupervised machine learning algorithms coded from scratch using basic Python libraries such as Numpy, Pandas and Matplotlib.</p>
+<p><a href="../links/SLR_Gradient_Descent.html">Part-1: Simple Linear Regression using various Gradient Descent Approaches</a> <br/>
 The goal is to build a Simple Linear Regression model from scratch using various Gradient Descent approaches such as Stochastic, Batch and Mini-Batch gradient descent.</p>
-<p><a href="../links/Multiple_LR.html">Part-2: Multiple Linear Regression</a> <br>
+<p><a href="../links/Multiple_LR.html">Part-2: Multiple Linear Regression</a> <br/>
 The goal is to build a Multiple Linear Regression model from scratch using Mini-Batch Gradient Descent approach.</p>
-<p><a href="../links/Polynomial_Regression.html">Part-3: Polynomial Regression</a> <br>
+<p><a href="../links/Polynomial_Regression.html">Part-3: Polynomial Regression</a> <br/>
 The goal is to build a Polynomial Regression model from scratch using Mini-Batch Gradient Descent approach.</p>
-<p><a href="../links/Logistic_Regression.html">Part-4: Logistic Regression</a> <br>
+<p><a href="../links/Logistic_Regression.html">Part-4: Logistic Regression</a> <br/>
 The goal is to build a Logistic Regression model from scratch using Mini-Batch Gradient Descent approach.</p>
-<p><a href="../links/Regularization.html">Part-5: Regularization: Ridge, Lasso and Elastic Net</a> <br>
+<p><a href="../links/Regularization.html">Part-5: Regularization: Ridge, Lasso and Elastic Net</a> <br/>
 The goal is to create a naive framework for building linear and logistic regression models with 𝑙1 (lasso), 𝑙2 (ridge), 𝑙1 𝑎𝑛𝑑 𝑙2 (elastic net) penalties. The framework is then used to build and fit various models with and without regularization using different datasets.</p>
-<p><a href="../links/KNN.html">Part-6: K-Nearest Neighbors</a> <br>
+<p><a href="../links/KNN.html">Part-6: K-Nearest Neighbors</a> <br/>
 The goal is to build a K-Nearest Neighbor classification model from scratch.</p>
-<p><a href="../links/Naive_Bayes.html">Part-7: Naive Bayes Classifier</a> <br>
+<p><a href="../links/Naive_Bayes.html">Part-7: Naive Bayes Classifier</a> <br/>
 The goal is to build a Gaussian Naive Bayes classifier from scratch. We will use the <a href="https://www.kaggle.com/seymasa/rice-dataset-gonenjasmine">Rice Seed classification</a> dataset to build a model and evaluate its performance.</p>
-<p><a href="../links/SVC.html">Part-8: Support Vector Classifier</a> <br>
+<p><a href="../links/SVC.html">Part-8: Support Vector Classifier</a> <br/>
 The goal is to build a naive Support Vector Classifier from scratch.</p>
-<p><a href="../links/Decision_Tree.html">Part-9: Decision Tree Classifier</a> <br>
+<p><a href="../links/Decision_Tree.html">Part-9: Decision Tree Classifier</a> <br/>
 The goal is to build a naive Decision Tree Classifier from scratch.</p>
-<p><a href="../links/Random_Forest.html">Part-10: Random Forest Classifier</a> <br>
+<p><a href="../links/Random_Forest.html">Part-10: Random Forest Classifier</a> <br/>
 The goal is to build a naive Random Forest Classifier from scratch.</p>
 <h5 id="language-python">Language: Python</h5>
-    </div>
-
-    
-    
-
-    
-  <hr />
-    <div class="row next-prev-navigator">
-
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-    
-      
-      <div class="col-md-6 previous-article">
-        <a href="/posts/nyc_taxi_dl/" class="btn btn-outline-info">
-          <span><i class="fas fa-chevron-circle-left"></i> Prev</span>
-          <br />
-          <span>NYC Taxi Fare Prediction using Pytorch</span>
-        </a>
-      </div>
-      
-    
-    
-      
-        
-        
-          
-              
-          
-        
-        <div class="col-md-6 next-article">
-          <a href="/posts/facerecognition/" class="btn btn-outline-info">
-            <span>Next <i class="fas fa-chevron-circle-right"></i></span>
-            <br />
-            <span>Face Recognition using Principal Components Analysis</span>
-          </a>
+        <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border-subtle); display: flex; gap: 10px; flex-wrap: wrap;">
+          <a class="btn btn-secondary btn-sm" href="/posts/">&larr; Back to Archive</a>
+          <a class="btn btn-ghost btn-sm" href="/">Home</a>
         </div>
-      
-    
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-  
-
-</div>
-
-  <hr />
-  
-  
-</div>
-
-  </div>
-
-  <footer class="container-fluid text-center align-content-center footer pb-2">
-  <div class="container pt-5">
-    <div class="row text-left">
-      <div class="col-md-4 col-sm-12">
-        <h5>Navigation</h5>
-        
-        <ul>
-            
-            <li class="nav-item">
-              <a class="smooth-scroll" href="#about">About</a>
-            </li>
-            
-            
-            <li class="nav-item">
-              <a class="smooth-scroll" href="#education">Education</a>
-            </li>
-            
-            
-            <li class="nav-item">
-              <a class="smooth-scroll" href="#experience">Experience</a>
-            </li>
-            
-            
-            <li class="nav-item">
-              <a class="smooth-scroll" href="#projects">Projects</a>
-            </li>
-            
-            
-            
-            <li class="nav-item">
-              <a class="smooth-scroll" href="#talks">Talks</a>
-            </li>
-            
-            
-            <li class="nav-item">
-              <a class="smooth-scroll" href="#skills">Skills</a>
-            </li>
-            
-        </ul>
-        
-
       </div>
-      <div class="col-md-4 col-sm-12">
-        <h5>Contact Me</h5>
-        <ul>
-          
-          <li><span>Email: </span> <span>mohitagr18@gmail.com</span></li>
-          
-        </ul>
-      </div>
-      <div class="col-md-4 col-sm-12">
-        
-
-    </div>
-  </div>
-  <hr />
-  <div class="container">
-    <div class="row text-left">
-      <div class="col-md-4">
-        <a id="theme" href="https://github.com/hossainemruz/toha" target="#">
-          <img src="/assets/images/logo-inverted.png">
-          Toha
-        </a>
-      </div>
-      <div class="col-md-4">© 2020 Copyright.</div>
-      <div class="col-md-4">
-        Powered by <a href="https://gohugo.io/">Hugo
-        <img
-          src="/assets/images/hugo-logo-wide.svg"
-          alt="Hugo Logo"
-          height="18"
-        />
-        </a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 Mohit Aggarwal. All rights reserved.</span>
+        <span><a href="/">Home</a> &middot; <a href="/#publications">Publications</a> &middot; <a href="/posts/">Archive</a> &middot; <a href="mailto:mohitagr18@gmail.com">mohitagr18@gmail.com</a></span>
       </div>
     </div>
-  </div>
-</footer>
-
-  <script src="/assets/js/jquery-3.4.1.min.js"></script>
-<script src="/assets/js/bootstrap.min.js"></script>
-
-<script src="/assets/js/navbar.js"></script>
-<script src="/assets/js/jquery.filterizr.min.js"></script>
-
-
-  
-  
-<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.1/highlight.min.js"></script>
-<script src="/assets/js/single.js"></script>
-<script>
-  hljs.initHighlightingOnLoad();
-</script>
-
-
+  </footer>
+  <script src="/assets/js/site.js"></script>
 </body>
-
 </html>

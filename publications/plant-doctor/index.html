@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Doctor: A Context-Aware Multimodal AI Agent — Mohit Aggarwal</title>
+  <meta name="description" content="Accepted IEEE AMLDS 2026 paper by Mohit Aggarwal presenting Plant Doctor, a context-aware multimodal diagnostic AI agent separating Gemini 2.5 Flash vision diagnosis from MCP-grounded environmental actuation." />
+  <link rel="canonical" href="https://mohitagr18.github.io/publications/plant-doctor/" />
+
+  <!-- Google Scholar / Highwire Press Citation Metadata -->
+  <meta name="citation_title" content="Plant Doctor: A Context-Aware Multimodal AI Agent" />
+  <meta name="citation_author" content="Aggarwal, Mohit" />
+  <meta name="citation_publication_date" content="2026" />
+  <meta name="citation_conference_title" content="2nd IEEE International Conference on Advanced Machine Learning and Data Science (AMLDS 2026)" />
+  <meta name="citation_publisher" content="IEEE" />
+  <meta name="citation_abstract" content="Multimodal vision models frequently misdiagnose plant health issues when relying solely on isolated leaf imagery without local environmental context. This paper presents Plant Doctor, a context-aware multimodal AI agent that separates visual diagnosis (Gemini 2.5 Flash) from downstream treatment planning. Specialist tools exposed through a Model Context Protocol (MCP) boundary retrieve real-time weather and soil telemetry from National Weather Service (NWS) and USDA APIs, enabling graceful degradation when evidence is incomplete and grounded recommendations when conditions are verified." />
+  <meta name="citation_public_url" content="https://mohitagr18.github.io/publications/plant-doctor/" />
+  <meta name="citation_language" content="en" />
+  <!-- Uncomment and point to the hosted Author Accepted Manuscript PDF when ready for direct Google Scholar full-text crawling:
+  <meta name="citation_pdf_url" content="https://mohitagr18.github.io/files/papers/plant-doctor-amlds2026.pdf" />
+  -->
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Plant Doctor: A Context-Aware Multimodal AI Agent" />
+  <meta property="og:description" content="Accepted at the 2nd IEEE International Conference on Advanced Machine Learning and Data Science (AMLDS 2026). Context-aware multimodal diagnostic agent using Gemini 2.5 Flash and real-time NWS/USDA APIs." />
+  <meta property="og:url" content="https://mohitagr18.github.io/publications/plant-doctor/" />
+
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Plant Doctor: A Context-Aware Multimodal AI Agent",
+    "name": "Plant Doctor: A Context-Aware Multimodal AI Agent",
+    "author": {
+      "@type": "Person",
+      "name": "Mohit Aggarwal",
+      "sameAs": [
+        "https://orcid.org/0009-0000-6247-9617",
+        "https://scholar.google.com/citations?user=jvYfHeoAAAAJ&hl=en"
+      ]
+    },
+    "datePublished": "2026",
+    "publisher": {
+      "@type": "Organization",
+      "name": "IEEE"
+    },
+    "isPartOf": {
+      "@type": "PublicationEvent",
+      "name": "2nd IEEE International Conference on Advanced Machine Learning and Data Science (AMLDS 2026)"
+    },
+    "url": "https://mohitagr18.github.io/publications/plant-doctor/",
+    "codeRepository": "https://github.com/the-write-path-code/ch09-plant-doctor"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">MA</span>
+        <span>Mohit Aggarwal</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/#publications">Publications</a></li>
+          <li><a href="/#experience">Experience</a></li>
+          <li><a href="/#work">Writing &amp; Work</a></li>
+          <li><a href="/#talks">Talks</a></li>
+          <li><a href="/#credentials">Credentials</a></li>
+          <li><a class="nav-cta" href="/files/Mohit_Aggarwal_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <a href="/#publications">Publications</a>
+          <span>/</span>
+          <span>IEEE AMLDS 2026</span>
+        </nav>
+
+        <div class="pub-meta-row">
+          <span class="badge badge-accepted">Accepted &middot; IEEE AMLDS 2026</span>
+          <span class="pub-venue">Sponsored by IEEE Systems, Man, and Cybernetics Society (IEEE SMCS) &middot; July 2026</span>
+        </div>
+
+        <h1 class="paper-title">Plant Doctor: A Context-Aware Multimodal AI Agent</h1>
+        <p class="pub-authors">
+          <strong>Mohit Aggarwal</strong> &middot;
+          <a href="https://orcid.org/0009-0000-6247-9617" target="_blank" rel="noopener noreferrer">ORCID: 0009-0000-6247-9617</a> &middot;
+          <a href="https://scholar.google.com/citations?user=jvYfHeoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+        </p>
+
+        <div class="paper-meta-grid">
+          <div>
+            <div class="paper-meta-label">Conference</div>
+            <div class="paper-meta-value">2nd IEEE International Conference on Advanced Machine Learning and Data Science (AMLDS 2026)</div>
+          </div>
+          <div>
+            <div class="paper-meta-label">Reference Code</div>
+            <div class="paper-meta-value"><a href="https://github.com/the-write-path-code/ch09-plant-doctor" target="_blank" rel="noopener noreferrer">ch09-plant-doctor</a></div>
+          </div>
+          <div>
+            <div class="paper-meta-label">Core Stack</div>
+            <div class="paper-meta-value">Gemini 2.5 Flash, MCP, NWS &amp; USDA APIs, Cloud Run</div>
+          </div>
+          <div>
+            <div class="paper-meta-label">Companion Essay</div>
+            <div class="paper-meta-value"><a href="https://ai.gopubby.com/my-ai-failed-my-garden-so-i-built-a-better-one-145327b08f93" target="_blank" rel="noopener noreferrer">My AI Failed My Garden (Medium)</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-body">
+      <div class="container article-content">
+        <h2>Abstract</h2>
+        <div class="abstract-box">
+          <p style="margin: 0;">
+            Multimodal vision models frequently misdiagnose plant health issues when relying solely on isolated leaf imagery without local environmental context. This paper presents Plant Doctor, a context-aware multimodal AI agent that separates visual diagnosis (Gemini 2.5 Flash) from downstream treatment planning. Specialist tools exposed through a Model Context Protocol (MCP) boundary retrieve real-time weather and soil telemetry from National Weather Service (NWS) and USDA APIs, enabling graceful degradation when evidence is incomplete and grounded recommendations when conditions are verified.
+          </p>
+        </div>
+
+        <h2>System Highlights</h2>
+        <ul>
+          <li><strong>Diagnosis Separated from Action:</strong> Vision-based pest and disease identification completes before treatment planning and never triggers intervention decisions in isolation.</li>
+          <li><strong>MCP Dual-Interface Specialist Tools:</strong> Weather, soil, and product-retrieval tools supply bounded local telemetry via a standardized Model Context Protocol boundary.</li>
+          <li><strong>Graceful Degradation &amp; Cloud Deployment:</strong> Explicitly distinguishes incomplete evidence from verified diagnoses and ships with Docker, GitHub Actions, Secret Manager, and Cloud Run deployment configurations.</li>
+        </ul>
+
+        <h2>BibTeX Citation</h2>
+        <div class="bibtex-wrap">
+          <pre id="bibtex-block">@inproceedings{aggarwal2026plant_doctor,
+  title={Plant Doctor: A Context-Aware Multimodal AI Agent},
+  author={Aggarwal, Mohit},
+  booktitle={Proceedings of the 2nd IEEE International Conference on Advanced Machine Learning and Data Science (AMLDS 2026)},
+  publisher={IEEE},
+  year={2026},
+  url={https://mohitagr18.github.io/publications/plant-doctor/}
+}</pre>
+        </div>
+        <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button class="btn btn-primary btn-sm" type="button" data-copy-target="bibtex-block">Copy BibTeX</button>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/the-write-path-code/ch09-plant-doctor" target="_blank" rel="noopener noreferrer">View Reference Implementation (GitHub)</a>
+          <a class="btn btn-ghost btn-sm" href="/#publications">&larr; Back to Publications</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top: 0;">
+        <span>&copy; 2026 Mohit Aggarwal. All rights reserved.</span>
+        <span><a href="/">Home</a> &middot; <a href="/#publications">Publications</a> &middot; <a href="mailto:mohitagr18@gmail.com">mohitagr18@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
