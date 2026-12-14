@@ -1117,6 +1117,148 @@ h4 {
   margin: 6px 0 12px;
 }
 
+.praise-marquee {
+  overflow: hidden;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+  position: relative;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 4%, #000 96%, transparent);
+}
+
+.praise-track {
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  width: max-content;
+  animation: praise-flow-ltr 65s linear infinite;
+  will-change: transform;
+}
+
+.praise-marquee:hover .praise-track,
+.praise-marquee:focus-within .praise-track {
+  animation-play-state: paused;
+}
+
+@keyframes praise-flow-ltr {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.praise-marquee-card {
+  flex: 0 0 360px;
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .praise-marquee {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .praise-track {
+    animation: none;
+    transform: none;
+  }
+  .praise-track-dup {
+    display: none;
+  }
+}
+
+/* Release Notification Dialog */
+.release-dialog {
+  max-width: 480px;
+  width: calc(100% - 32px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 24px 26px;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22);
+  background: var(--bg-surface);
+  color: var(--ink-body);
+}
+
+.release-dialog::backdrop {
+  background: rgba(15, 23, 42, 0.48);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.release-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.release-dialog-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin: 0;
+}
+
+.release-dialog-close {
+  background: transparent;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--ink-muted);
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.1rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.release-dialog-close:hover {
+  background: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.release-dialog-desc {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  margin: 0 0 18px;
+  line-height: 1.55;
+}
+
+.release-dialog-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.release-dialog-actions .btn {
+  width: 100%;
+  justify-content: space-between;
+}
+
+.release-dialog-status {
+  font-size: 0.82rem;
+  color: var(--badge-accepted-fg);
+  font-weight: 500;
+  min-height: 1.2em;
+  margin-top: 10px;
+}
+
 .praise-strip {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -1433,5 +1575,8 @@ h4 {
   }
   .section {
     padding: 52px 0;
+  }
+  .praise-marquee-card {
+    flex: 0 0 290px;
   }
 }

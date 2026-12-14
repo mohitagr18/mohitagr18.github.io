@@ -89,7 +89,7 @@
     });
   });
 
-  // Email button: copies email to clipboard with immediate visual feedback while allowing mailto:
+  // Email button: copies email to clipboard with immediate visual feedback
   document.querySelectorAll("[data-copy-email]").forEach(function (el) {
     el.addEventListener("click", function () {
       var email = el.getAttribute("data-copy-email");
@@ -97,12 +97,40 @@
       var original = el.textContent;
       copyText(email, function () {
         el.textContent = "Copied: " + email;
+        var modalStatus = document.getElementById("release-dialog-status");
+        if (modalStatus && el.closest("#release-notify-dialog")) {
+          modalStatus.textContent = "Copied " + email + " to your clipboard.";
+        }
         setTimeout(function () {
           el.textContent = original;
         }, 2400);
       });
     });
   });
+
+  // Release Notification Modal (<dialog>)
+  var notifyDialog = document.getElementById("release-notify-dialog");
+  if (notifyDialog && typeof notifyDialog.showModal === "function") {
+    document.querySelectorAll("[data-open-notify-modal]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var status = document.getElementById("release-dialog-status");
+        if (status) status.textContent = "";
+        notifyDialog.showModal();
+      });
+    });
+
+    notifyDialog.querySelectorAll("[data-close-notify-modal]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        notifyDialog.close();
+      });
+    });
+
+    notifyDialog.addEventListener("click", function (event) {
+      if (event.target === notifyDialog) {
+        notifyDialog.close();
+      }
+    });
+  }
 
   // Active nav highlighting on scroll
   var sections = document.querySelectorAll("main section[id]");

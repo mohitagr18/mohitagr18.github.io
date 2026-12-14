@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Building Safe Agentic AI for Enterprise Systems (Wiley-IEEE Press) — Mohit Aggarwal</title>
-  <meta name="description" content="Building Safe Agentic AI for Enterprise Systems by Mohit Aggarwal (Wiley-IEEE Press, ISBN 978-1-394-48559-8). 15-chapter production framework for grounded retrieval, MCP tool boundaries, idempotency, OCC, and CI/CD verification." />
+  <meta name="description" content="Building Safe Agentic AI for Enterprise Systems by Mohit Aggarwal (Wiley-IEEE Press, ISBN 978-1-394-48559-8, In Production — Expected Q3 2027). 15-chapter production framework for grounded retrieval, MCP tool boundaries, idempotency, OCC, and CI/CD verification." />
   <link rel="canonical" href="https://mohitagr18.github.io/publications/building-safe-agentic-ai/" />
 
   <meta name="citation_title" content="Building Safe Agentic AI for Enterprise Systems" />
@@ -104,7 +104,7 @@
           <div>
             <div class="pub-meta-row">
               <span class="badge badge-book">Forthcoming Book &middot; Wiley-IEEE Press</span>
-              <span class="pub-venue">Manuscript Complete &middot; Under Peer Review &middot; ISBN 978-1-394-48559-8</span>
+              <span class="pub-venue">Manuscript Complete &middot; In Production (Expected Q3 2027) &middot; ISBN 978-1-394-48559-8</span>
             </div>
 
             <h1 class="paper-title" style="margin-bottom: 8px;">Building Safe Agentic AI for Enterprise Systems</h1>
@@ -118,8 +118,11 @@
             <div style="display: flex; gap: 10px; flex-wrap: wrap;">
               <a class="btn btn-primary btn-sm" href="https://github.com/the-write-path-code" target="_blank" rel="noopener noreferrer">Companion Code (15 Repos) &rarr;</a>
               <a class="btn btn-secondary btn-sm" href="https://the-write-path-code.github.io/.github/" target="_blank" rel="noopener noreferrer">Interactive Architecture Map</a>
-              <a class="btn btn-ghost btn-sm" href="mailto:mohitagr18@gmail.com?subject=Release%20Updates%20%E2%80%94%20Building%20Safe%20Agentic%20AI%20for%20Enterprise%20Systems" data-copy-email="mohitagr18@gmail.com">Notify Me on Release</a>
+              <button class="btn btn-ghost btn-sm" type="button" data-open-notify-modal>Notify Me on Release</button>
             </div>
+            <p style="margin: 10px 0 0; font-size: 0.82rem; color: var(--ink-muted);">
+              Get a single release-day notification plus occasional architecture breakdowns on production agentic systems&mdash;or follow via <a href="/index.xml">RSS</a>.
+            </p>
           </div>
         </div>
 
@@ -335,11 +338,11 @@
           <h2>Stay Updated on Release &amp; Errata</h2>
           <div class="abstract-box">
             <p style="margin: 0 0 14px;">
-              The manuscript is complete and under peer review with <strong>Wiley-IEEE Press (ISBN 978-1-394-48559-8)</strong>. Star or watch the companion GitHub organization to follow code releases, or send a note to receive publication launch updates or request a review copy.
+              The manuscript is complete and in production with <strong>Wiley-IEEE Press (ISBN 978-1-394-48559-8, expected Q3 2027)</strong>. Get a single release-day notification plus occasional architecture breakdowns on production agentic systems&mdash;or follow via <a href="/index.xml">RSS</a>.
             </p>
             <div style="display: flex; gap: 10px; flex-wrap: wrap;">
               <a class="btn btn-primary btn-sm" href="https://github.com/the-write-path-code" target="_blank" rel="noopener noreferrer">Watch Companion Repos on GitHub</a>
-              <a class="btn btn-secondary btn-sm" href="mailto:mohitagr18@gmail.com?subject=Release%20Updates%20%E2%80%94%20Building%20Safe%20Agentic%20AI%20for%20Enterprise%20Systems" data-copy-email="mohitagr18@gmail.com">Request Release Notification</a>
+              <button class="btn btn-secondary btn-sm" type="button" data-open-notify-modal>Request Release Notification</button>
               <a class="btn btn-ghost btn-sm" href="/#publications">&larr; Back to Publications</a>
             </div>
           </div>
@@ -356,6 +359,34 @@
       </div>
     </div>
   </footer>
+
+  <dialog class="release-dialog" id="release-notify-dialog" aria-labelledby="release-dialog-title">
+    <div class="release-dialog-header">
+      <h3 class="release-dialog-title" id="release-dialog-title">Book Release Notification</h3>
+      <button class="release-dialog-close" type="button" data-close-notify-modal aria-label="Close modal">&times;</button>
+    </div>
+    <p class="release-dialog-desc">
+      Get a single release-day email when <em>Building Safe Agentic AI for Enterprise Systems</em> (Wiley-IEEE Press, ISBN 978-1-394-48559-8) launches in Q3 2027, or follow updates directly via GitHub and RSS.
+    </p>
+    <div class="release-dialog-actions">
+      <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohitagr18@gmail.com&amp;su=Release%20Notification%20%E2%80%94%20Building%20Safe%20Agentic%20AI%20for%20Enterprise%20Systems&amp;body=Hi%20Mohit%2C%0A%0APlease%20notify%20me%20when%20Building%20Safe%20Agentic%20AI%20for%20Enterprise%20Systems%20is%20released." target="_blank" rel="noopener noreferrer">
+        <span>Open in Gmail (Web)</span><span>&rarr;</span>
+      </a>
+      <a class="btn btn-secondary" href="mailto:mohitagr18@gmail.com?subject=Release%20Notification%20%E2%80%94%20Building%20Safe%20Agentic%20AI%20for%20Enterprise%20Systems&amp;body=Hi%20Mohit%2C%20please%20notify%20me%20when%20the%20book%20is%20released.">
+        <span>Open Default Mail App</span><span>&rarr;</span>
+      </a>
+      <button class="btn btn-secondary" type="button" data-copy-email="mohitagr18@gmail.com">
+        <span>Copy Email (mohitagr18@gmail.com)</span><span>Copy</span>
+      </button>
+      <a class="btn btn-ghost" href="https://github.com/the-write-path-code" target="_blank" rel="noopener noreferrer">
+        <span>Watch Companion Repo on GitHub</span><span>&rarr;</span>
+      </a>
+      <a class="btn btn-ghost" href="/index.xml">
+        <span>Follow via RSS Feed</span><span>&rarr;</span>
+      </a>
+    </div>
+    <div class="release-dialog-status" id="release-dialog-status" role="status" aria-live="polite"></div>
+  </dialog>
 
   <script src="/assets/js/site.js"></script>
 </body>
